@@ -1,0 +1,33 @@
+{
+  "mcpServers": {
+    "filmcraft-live": {
+      "command": "/Applications/FilmCraft.app/Contents/MacOS/FilmCraft",
+      "args": ["--mcp", "--bridge", "127.0.0.1:9876"],
+      "env": {
+        "FILMCRAFT_CONTROL_TOKEN": "<YOUR_CONTROL_TOKEN>"
+      }
+    },
+    "soundcraft-live": {
+      "command": "/Applications/SoundCraft.app/Contents/MacOS/SoundCraft",
+      "args": ["--mcp", "--bridge", "127.0.0.1:9875"]
+    },
+    "effectcraft-live": {
+      "command": "/Applications/EffectCraft.app/Contents/MacOS/EffectCraft",
+      "args": ["--mcp", "--bridge", "127.0.0.1:9877"]
+    },
+    "photocraft-live": {
+      "command": "/Applications/PhotoCraft.app/Contents/MacOS/PhotoCraft",
+      "args": ["--mcp", "--bridge", "127.0.0.1:7878"],
+      "env": {
+        "PHOTOCRAFT_CONTROL_TOKEN": "<YOUR_CONTROL_TOKEN>"
+      }
+    },
+    "vectorcraft-live": {
+      "command": "/Applications/VectorCraft.app/Contents/MacOS/VectorCraft",
+      "args": ["--mcp", "--bridge", "127.0.0.1:7979"],
+      "env": {
+        "VECTORCRAFT_CONTROL_TOKEN": "<YOUR_CONTROL_TOKEN>"
+      }
+    }
+  }
+}

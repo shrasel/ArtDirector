@@ -1,0 +1,55 @@
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+
+# Node / HyperFrames
+node_modules/
+package-lock.json
+.hyperframes/
+dist/
+build/
+
+# Studio runtime outputs & user workspace
+studio/
+ready_for_review/
+published/
+logs/
+*.log
+
+# Rendered media & audio
+*.mp4
+*.mov
+*.mkv
+*.webm
+*.wav
+*.mp3
+*.m4a
+*.aac
+
+# Native Craft project files
+*.fcraft
+*.scraft
+*.ecproj
+*.pcraft
+*.anicraft
+*.tcraft
+
+# Secrets & local config
+.env
+.env.*
+*.local.json
+mcp_config.json
+
+# OS & Editors
+.DS_Store
+._*
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*.swo

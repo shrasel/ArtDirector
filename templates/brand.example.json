@@ -1,0 +1,66 @@
+{
+  "brand_version": "1.0",
+  "theme_name": "Natural Sage",
+  "theme_vibe": "Calm, grounded, tactile editorial",
+  "channel": {
+    "show_channel_name": false,
+    "channel_name": "",
+    "show_footer_brand": false,
+    "footer_tagline": "",
+    "show_footer_progress_pills": true
+  },
+  "palette": {
+    "canvas_bg": "#F4F5EF",
+    "card_light": "#FAFAF6",
+    "card_subtle": "#ECEEE5",
+    "card_dark": "#26332C",
+    "card_dark_row": "#304038",
+    "ink_primary": "#26332C",
+    "ink_secondary": "#4B5A51",
+    "ink_muted": "#6E7B73",
+    "accent_primary": "#285943",
+    "accent_secondary": "#789B6A",
+    "accent_status": "#C77854",
+    "accent_status_tint": "#F4E5DC",
+    "divider": "#D6DBCE"
+  },
+  "typography": {
+    "display": { "family": "DIN Condensed", "style": "Bold" },
+    "mono": { "family": "JetBrains Mono", "style": "Regular" },
+    "body": { "family": "Avenir Next", "style": "Medium" }
+  },
+  "assets": {
+    "presenter_sprites": ""
+  },
+  "video": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "safe_margin_x": 64,
+    "safe_margin_y": 96,
+    "shorts_max_words": 540,
+    "shorts_max_duration_sec": 176.0,
+    "shorts_hard_limit_sec": 180.0,
+    "presenter_style": "circle",
+    "presenter_overlay_xy": [756, 1510],
+    "motion_engine": "hyperframes"
+  },
+  "audio": {
+    "tts_engine": "edge-tts",
+    "voice": "en-US-AndrewNeural",
+    "voice_rate": "+3%",
+    "lead_in_ms": 400,
+    "tail_pad_sec": 1.4,
+    "sample_rate": 48000,
+    "target_lufs": -16.0,
+    "music_style": "warm-editorial-rhodes"
+  },
+  "delivery": {
+    "timezone": "America/Chicago",
+    "enable_gdrive_upload": false,
+    "gdrive_review_folder": "YouTube Shorts Review",
+    "enable_email_notify": false,
+    "notify_email": "",
+    "enable_macos_notification": false
+  }
+}
